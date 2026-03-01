@@ -1,5 +1,5 @@
 ---
-name: baoyu-knowledge-explorer
+name: knowledge-explorer
 description: Use when user asks "what is X", "explain X", "科普X", "什么是X", wants to understand a new concept, technology, company, project, model, or tool, or uses /explain command. Also use for knowledge base operations like listing or searching cached knowledge.
 ---
 

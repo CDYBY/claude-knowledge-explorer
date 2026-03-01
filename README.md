@@ -23,10 +23,10 @@ AI 时代的知识扫盲工具 —— 一个 Claude Code Skill，帮你快速了
 
 ```bash
 # 1. 克隆仓库到 Claude Code skills 目录
-git clone https://github.com/CDYBY/claude-knowledge-explorer.git ~/.claude/skills/baoyu-knowledge-explorer
+git clone https://github.com/CDYBY/claude-knowledge-explorer.git ~/.claude/skills/knowledge-explorer
 
 # 2. 安装依赖
-cd ~/.claude/skills/baoyu-knowledge-explorer/scripts && npx -y bun install
+cd ~/.claude/skills/knowledge-explorer/scripts && npx -y bun install
 
 # 3. 重启 Claude Code
 ```
@@ -40,10 +40,10 @@ cd ~/.claude/skills/baoyu-knowledge-explorer/scripts && npx -y bun install
 git clone https://github.com/CDYBY/claude-knowledge-explorer.git /tmp/claude-knowledge-explorer
 
 # 2. 复制到 skills 目录
-cp -r /tmp/claude-knowledge-explorer ~/.claude/skills/baoyu-knowledge-explorer
+cp -r /tmp/claude-knowledge-explorer ~/.claude/skills/knowledge-explorer
 
 # 3. 安装依赖
-cd ~/.claude/skills/baoyu-knowledge-explorer/scripts && npx -y bun install
+cd ~/.claude/skills/knowledge-explorer/scripts && npx -y bun install
 
 # 4. 清理
 rm -rf /tmp/claude-knowledge-explorer
@@ -117,7 +117,7 @@ explain LangChain
 ## 项目结构
 
 ```
-baoyu-knowledge-explorer/
+knowledge-explorer/
   SKILL.md              # Claude Code skill 定义文件
   scripts/
     main.ts             # 入口编排器
