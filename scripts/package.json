@@ -1,0 +1,8 @@
+{
+  "name": "baoyu-knowledge-explorer-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.4.1"
+  }
+}
